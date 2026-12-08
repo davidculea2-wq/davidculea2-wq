@@ -1,4 +1,5 @@
-import os, hashlib
+import hashlib
+import os
 
 MAGIC = {b"\x89PNG": "PNG", b"%PDF": "PDF", b"PK\x03\x04": "ZIP"}
 
@@ -13,9 +14,11 @@ def tip(head):
 def amprenta_fisier(cale):
     with open(cale, "rb") as f:
         date = f.read()
-    return {"nume": os.path.basename(cale),
-            "tip": tip(date[:8]),
-            "sha256": hashlib.sha256(date).hexdigest()[:16]}
+    return {
+        "nume": os.path.basename(cale),
+        "tip": tip(date[:8]),
+        "sha256": hashlib.sha256(date).hexdigest()[:16],
+    }
 
 
 def scaneaza(folder):

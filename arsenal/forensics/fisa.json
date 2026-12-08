@@ -1,0 +1,16 @@
+{
+  "intrare_originala": "RkxBR3tsYWI2X3JlZmFjdXRfb2t9",
+  "straturi_decodate": [
+    {
+      "metoda": "base64",
+      "rezultat": "FLAG{lab6_refacut_ok}"
+    }
+  ],
+  "text_final": "FLAG{lab6_refacut_ok}",
+  "xor_candidati": [],
+  "hash_spart": {
+    "algoritm": "openssl_sha256",
+    "parola": "lab6_secret",
+    "hash": "251ca8b381a119a208676bba3e986fcffd79110f3e4e599364b93ca5d22576e4"
+  }
+}
