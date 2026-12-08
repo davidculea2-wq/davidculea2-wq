@@ -1,19 +1,118 @@
 {
-    "suid": {
-        "gasite": 13,
-        "risc_mare": 4
+    "categorii": {
+        "suid": [
+            {
+                "cale": "/bin/cat",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/bin/cp",
+                "nou": true,
+                "risc": "mare"
+            },
+            {
+                "cale": "/bin/find",
+                "nou": true,
+                "risc": "mare"
+            },
+            {
+                "cale": "/bin/grep",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/bin/less",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/bin/ls",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/bin/more",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/bin/nano",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/usr/bin/awk",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/usr/bin/head",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/usr/bin/nmap",
+                "nou": true,
+                "risc": "mare"
+            },
+            {
+                "cale": "/usr/bin/tail",
+                "nou": false,
+                "risc": "scazut"
+            },
+            {
+                "cale": "/usr/bin/vim.basic",
+                "nou": true,
+                "risc": "mare"
+            }
+        ],
+        "sudo": [
+            {
+                "regula": "ana ALL=(ALL) NOPASSWD: ALL",
+                "risc": "mare"
+            },
+            {
+                "regula": "root ALL=(ALL) ALL",
+                "risc": "mare"
+            },
+            {
+                "regula": "www-data ALL=(www-data) NOPASSWD: /bin/ls",
+                "risc": "mare"
+            }
+        ],
+        "cron": [
+            {
+                "task": "*/5 * * * * root /usr/local/bin/backup.sh",
+                "risc": "scazut"
+            },
+            {
+                "task": "0 2 * * * root /home/ana/script.py",
+                "risc": "scazut"
+            },
+            {
+                "task": "15 4 * * 1 root /usr/bin/apt update",
+                "risc": "scazut"
+            }
+        ]
     },
-    "sudo": {
-        "gasite": 0,
-        "risc_mare": 0
-    },
-    "cron": {
-        "gasite": 0,
-        "risc_mare": 0
-    },
-    "utilizatori_implicati": [
-        "ana",
-        "root",
-        "www-data"
-    ]
+    "rezumat": {
+        "suid": {
+            "gasite": 13,
+            "risc_mare": 4
+        },
+        "sudo": {
+            "gasite": 3,
+            "risc_mare": 3
+        },
+        "cron": {
+            "gasite": 3,
+            "risc_mare": 0
+        },
+        "utilizatori": [
+            "ana",
+            "root",
+            "www-data"
+        ]
+    }
 }
