@@ -1,0 +1,26 @@
+{
+    "categorii": {
+        "suid": [],
+        "sudo": [],
+        "cron": []
+    },
+    "rezumat": {
+        "suid": {
+            "gasite": 0,
+            "risc_mare": 0
+        },
+        "sudo": {
+            "gasite": 0,
+            "risc_mare": 0
+        },
+        "cron": {
+            "gasite": 0,
+            "risc_mare": 0
+        },
+        "utilizatori": [
+            "ana",
+            "root",
+            "www-data"
+        ]
+    }
+}
